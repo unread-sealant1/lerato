@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Lerato Ramodisa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Lerato Ramodisa</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="astronomy.html">Astronomy</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <button id="theme-btn" title="Toggle Theme">🌙</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">A Short Astronomy Lesson</h2>
+                <div class="video-wrapper">
+                    <video controls poster="media/video-placeholder.jpg">
+                        <source src="media/video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section bg-secondary">
+            <div class="container">
+                <h2 class="section-title">Astronomy Gallery</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-caption="The majestic Milky Way" data-full="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=2072">
+                        <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=2072" alt="Milky Way">
+                        <span class="credit">Image: NASA</span>
+                    </div>
+                    <div class="gallery-item" data-caption="Glimmering distant stars" data-full="https://images.unsplash.com/photo-1766995596065-590702fcce47?fm=jpg&q=60&w=3000&auto=format&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1766995596065-590702fcce47?fm=jpg&q=60&w=3000&auto=format&fit=crop" alt="Stars">
+                        <span class="credit">Image: Unsplash</span>
+                    </div>
+                    <div class="gallery-item" data-caption="A spiral galaxy in deep space" data-full="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=2070">
+                        <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=2070" alt="Galaxy">
+                        <span class="credit">Image: NASA</span>
+                    </div>
+                    <div class="gallery-item" data-caption="A colourful nebula" data-full="https://images.unsplash.com/photo-1767562521358-dc8670bdd0c7?fm=jpg&q=60&w=3000&auto=format&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1767562521358-dc8670bdd0c7?fm=jpg&q=60&w=3000&auto=format&fit=crop" alt="Nebula">
+                        <span class="credit">Image: Unsplash</span>
+                    </div>
+                    <div class="gallery-item" data-caption="An exotic exoplanet" data-full="https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?q=80&w=1974">
+                        <img src="https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?q=80&w=1974" alt="Exoplanet">
+                        <span class="credit">Image: NASA</span>
+                    </div>
+                    <div class="gallery-item" data-caption="The SALT telescope dome" data-full="https://upload.wikimedia.org/wikipedia/commons/c/c3/Southern_African_Large_Telescope_720x576px.jpg">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Southern_African_Large_Telescope_720x576px.jpg" alt="SALT Telescope">
+                        <span class="credit">Image: SALT</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img src="" alt="Enlarged view" id="lightbox-img">
+        <div id="lightbox-caption"></div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p><strong>Lerato Ramodisa</strong></p>
+            <p>Aspiring Teacher | Astronomy Enthusiast</p>
+            <p class="copyright">&copy; <span id="current-year"></span> Lerato Ramodisa</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

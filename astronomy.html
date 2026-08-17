@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astronomy | Lerato Ramodisa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Lerato Ramodisa</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="astronomy.html" class="active">Astronomy</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <button id="theme-btn" title="Toggle Theme">🌙</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="astronomy" class="section astronomy-intro">
+            <div class="container">
+                <div class="intro-layout">
+                    <div class="intro-text">
+                        <h2 class="section-title" style="text-align: left;">Discover Astronomy</h2>
+                        <p>Astronomy helps us understand the objects and events beyond Earth. From stars and planets to galaxies and distant worlds, it gives us an opportunity to explore some of the biggest questions about our universe.</p>
+                    </div>
+                    <div class="intro-image">
+                        <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=2070" alt="Galaxy" class="astronomy-img-main">
+                    </div>
+                </div>
+            </div>
+            <div class="stars-container" id="stars-intro"></div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Main Astronomy Lesson</h2>
+                <h3 class="lesson-subtitle" style="text-align: center; margin-bottom: 30px; font-size: 1.8rem;">Birth, Life and Death of a Star</h3>
+
+                <div class="interactive-lesson">
+                    <div class="lesson-nav">
+                        <button class="lesson-tab active" data-stage="birth">01 Birth</button>
+                        <button class="lesson-tab" data-stage="life">02 Life</button>
+                        <button class="lesson-tab" data-stage="death">03 Death</button>
+                    </div>
+
+                    <div class="lesson-content-wrapper">
+                        <div class="lesson-image-container">
+                            <img src="https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2025/09/STScI-01K2JB448ZJPP4WK4JJ7W05EC8.png" id="lesson-image" alt="Nebula - Star Birth">
+                        </div>
+                        <div class="lesson-text-container">
+                            <div id="birth" class="stage-content active">
+                                <h3>The Birth of a Star</h3>
+                                <p>Stars exist for a finite period of time. They don't live forever, and their journey begins in the most beautiful places in space.</p>
+                                <p>Stars form inside huge clouds of gas and dust called <strong>nebulae</strong>. Within these clouds, <strong>gravity</strong> pulls the gas and dust together. As the cloud slowly collapses, the material is pulled closer and closer.</p>
+                                <p>As the material contracts, it becomes hotter. When the temperature becomes high enough, a <strong>nuclear fusion reaction</strong> begins. This incredible process changes hydrogen into helium and releases huge amounts of energy into space, marking the birth of a new star.</p>
+                                <div class="visual-flow">
+                                    <span>Nebula</span> &rarr; <span>Gravity</span> &rarr; <span>Collapse</span> &rarr; <span>Heat</span> &rarr; <span>Nuclear Fusion</span>
+                                </div>
+                            </div>
+                            <div id="life" class="stage-content">
+                                <h3>The Life of a Star</h3>
+                                <p>Once a star is born, it enters the longest stage of its life. Over billions of years, stars change in appearance and size.</p>
+                                <p>Did you know that color tells us about temperature? Stars that appear <strong>blue</strong> are hotter and are usually younger than stars that appear <strong>red</strong>.</p>
+                                <p>Our own Sun is a medium-sized yellow star. It is currently about halfway through its life cycle, with a total expected lifespan of approximately 9 billion years. For most of this time, the Sun stays stable by changing hydrogen into helium through nuclear fusion.</p>
+                                <p>As stars reach the end of their lives, they begin to change. Stars like our Sun will eventually expand and become <strong>red giants</strong>.</p>
+                                <div class="visual-flow">
+                                    <span>Main Sequence Star</span> &rarr; <span>Older Star</span> &rarr; <span>Red Giant</span>
+                                </div>
+                            </div>
+                            <div id="death" class="stage-content">
+                                <h3>The Death of a Star</h3>
+                                <p>Eventually, every star runs out of the fuel it needs to keep its nuclear reactions going. When the fuel runs out, the star enters its final act.</p>
+                                <p>For stars like our Sun, the core contracts and becomes a small, dense object called a <strong>white dwarf</strong>. Meanwhile, the outer layers of gas are expelled into space.</p>
+                                <p>These expelled gases form a glowing, expanding cloud around the white dwarf, known as a <strong>planetary nebula</strong>. These nebulae are illuminated by the remaining white dwarf and are some of the most beautiful objects to observe in the night sky.</p>
+                                <div class="visual-flow">
+                                    <span>Fuel Runs Out</span> &rarr; <span>Outer Layers Expelled</span> &rarr; <span>Planetary Nebula</span> &rarr; <span>White Dwarf</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="think-about-it">
+                    <h3>Think About It</h3>
+                    <ul>
+                        <li>"What happens when gravity pulls gas and dust together?"</li>
+                        <li>"Why are some stars hotter than others?"</li>
+                        <li>"What happens when a star runs out of fuel?"</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-secondary">
+            <div class="container">
+                <h2 class="section-title">The Stellar Lifecycle</h2>
+                <div class="stellar-timeline">
+                    <div class="timeline-step">
+                        <span class="step-label">NEBULA</span>
+                    </div>
+                    <div class="timeline-arrow">↓</div>
+                    <div class="timeline-step">
+                        <span class="step-label">STAR FORMS</span>
+                    </div>
+                    <div class="timeline-arrow">↓</div>
+                    <div class="timeline-step">
+                        <span class="step-label">MAIN SEQUENCE</span>
+                    </div>
+                    <div class="timeline-arrow">↓</div>
+                    <div class="timeline-step">
+                        <span class="step-label">STAR EVOLVES</span>
+                    </div>
+                    <div class="timeline-arrow">↓</div>
+                    <div class="timeline-step">
+                        <span class="step-label">RED GIANT</span>
+                    </div>
+                    <div class="timeline-arrow">↓</div>
+                    <div class="timeline-step">
+                        <span class="step-label">PLANETARY NEBULA</span>
+                    </div>
+                    <div class="timeline-arrow">↓</div>
+                    <div class="timeline-step">
+                        <span class="step-label">WHITE DWARF</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="south-africa" class="section">
+            <div class="container">
+                <h2 class="section-title">Astronomy in South Africa</h2>
+                <p class="section-intro" style="text-align:center; margin-bottom: 40px;">South Africa is home to important astronomical facilities that help scientists observe and study the universe.</p>
+
+                <div class="sa-grid">
+                    <div class="sa-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Southern_African_Large_Telescope_720x576px.jpg" alt="SALT Telescope">
+                        <div class="sa-card-content">
+                            <h3>Southern African Large Telescope (SALT)</h3>
+                            <p>SALT is a major optical telescope located near Sutherland in South Africa's Northern Cape. It allows astronomers to study stars, galaxies and other objects in the universe.</p>
+                            <a href="https://www.salt.ac.za/" target="_blank" class="btn-link">Visit SALT</a>
+                        </div>
+                    </div>
+                    <div class="sa-card">
+                        <div class="sa-card-content">
+                            <h3>South African Astronomical Observatory (SAAO)</h3>
+                            <p>The SAAO is the national center for astronomical research in South Africa, managing world-class facilities that enable deep-space observations and scientific breakthroughs.</p>
+                            <a href="https://www.saao.ac.za/" target="_blank" class="btn-link">Visit SAAO</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>Lerato Ramodisa</strong></p>
+            <p>Aspiring Teacher | Astronomy Enthusiast</p>
+            <p class="copyright">&copy; <span id="current-year"></span> Lerato Ramodisa</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
